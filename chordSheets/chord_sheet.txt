@@ -1,0 +1,865 @@
+toBeInferenced
+Predicted Chord: F#:maj
+Interval: 0.0s - 0.023219954648526078s
+
+Predicted Chord: Bb:maj
+Interval: 0.023219954648526078s - 0.046439909297052155s
+
+Predicted Chord: D:min
+Interval: 0.046439909297052155s - 0.06965986394557823s
+
+Predicted Chord: Eb:maj
+Interval: 0.06965986394557823s - 0.09287981859410431s
+
+Predicted Chord: Ab:maj
+Interval: 0.09287981859410431s - 0.16253968253968254s
+
+Predicted Chord: Eb:maj
+Interval: 0.16253968253968254s - 0.18575963718820862s
+
+Predicted Chord: Eb:min
+Interval: 0.18575963718820862s - 0.46439909297052157s
+
+Predicted Chord: B:min
+Interval: 0.46439909297052157s - 0.4876190476190476s
+
+Predicted Chord: C:maj
+Interval: 0.4876190476190476s - 0.5108390022675737s
+
+Predicted Chord: C:min
+Interval: 0.5108390022675737s - 0.5340589569160997s
+
+Predicted Chord: Eb:maj
+Interval: 0.5340589569160997s - 0.5804988662131519s
+
+Predicted Chord: Ab:maj
+Interval: 0.5804988662131519s - 0.603718820861678s
+
+Predicted Chord: Ab:min
+Interval: 0.603718820861678s - 0.626938775510204s
+
+Predicted Chord: Ab:maj
+Interval: 0.626938775510204s - 0.6965986394557823s
+
+Predicted Chord: Ab:min
+Interval: 0.6965986394557823s - 0.7198185941043084s
+
+Predicted Chord: Eb:maj
+Interval: 0.7198185941043084s - 0.8823582766439909s
+
+Predicted Chord: Eb:min
+Interval: 0.8823582766439909s - 0.905578231292517s
+
+Predicted Chord: Eb:maj
+Interval: 0.905578231292517s - 1.18421768707483s
+
+Predicted Chord: G:min
+Interval: 1.18421768707483s - 1.6950566893424037s
+
+Predicted Chord: Eb:maj
+Interval: 1.6950566893424037s - 1.787936507936508s
+
+Predicted Chord: Bb:min
+Interval: 1.787936507936508s - 1.811156462585034s
+
+Predicted Chord: G:min
+Interval: 1.811156462585034s - 1.8343764172335602s
+
+Predicted Chord: F#:maj
+Interval: 1.8343764172335602s - 1.8575963718820863s
+
+Predicted Chord: G:min
+Interval: 1.8575963718820863s - 1.8808163265306121s
+
+Predicted Chord: Eb:maj
+Interval: 1.8808163265306121s - 1.9040362811791383s
+
+Predicted Chord: Eb:min
+Interval: 1.9040362811791383s - 1.9272562358276644s
+
+Predicted Chord: Eb:maj
+Interval: 1.9272562358276644s - 1.9736961451247166s
+
+Predicted Chord: Eb:min
+Interval: 1.9736961451247166s - 2.089795918367347s
+
+Predicted Chord: Eb:maj
+Interval: 2.089795918367347s - 2.136235827664399s
+
+Predicted Chord: Eb:min
+Interval: 2.136235827664399s - 2.182675736961451s
+
+Predicted Chord: Bb:maj
+Interval: 2.182675736961451s - 2.2755555555555556s
+
+Predicted Chord: Eb:min
+Interval: 2.2755555555555556s - 2.2987755102040817s
+
+Predicted Chord: Bb:maj
+Interval: 2.2987755102040817s - 2.345215419501134s
+
+Predicted Chord: Eb:maj
+Interval: 2.345215419501134s - 2.391655328798186s
+
+Predicted Chord: Ab:maj
+Interval: 2.391655328798186s - 2.5309750566893423s
+
+Predicted Chord: Eb:maj
+Interval: 2.5309750566893423s - 2.5541950113378684s
+
+Predicted Chord: F#:maj
+Interval: 2.5541950113378684s - 2.5774149659863945s
+
+Predicted Chord: D:maj
+Interval: 2.5774149659863945s - 2.6006349206349206s
+
+Predicted Chord: Eb:maj
+Interval: 2.6006349206349206s - 3.2275736961451247s
+
+Predicted Chord: G:min
+Interval: 3.2275736961451247s - 3.297233560090703s
+
+Predicted Chord: Eb:maj
+Interval: 3.297233560090703s - 3.5526530612244898s
+
+Predicted Chord: G:min
+Interval: 3.5526530612244898s - 3.575873015873016s
+
+Predicted Chord: Eb:maj
+Interval: 3.575873015873016s - 3.599092970521542s
+
+Predicted Chord: G:min
+Interval: 3.599092970521542s - 3.645532879818594s
+
+Predicted Chord: Eb:maj
+Interval: 3.645532879818594s - 3.6687528344671203s
+
+Predicted Chord: G:min
+Interval: 3.6687528344671203s - 3.6919727891156464s
+
+Predicted Chord: D:maj
+Interval: 3.6919727891156464s - 3.7384126984126986s
+
+Predicted Chord: G:min
+Interval: 3.7384126984126986s - 3.7616326530612243s
+
+Predicted Chord: Eb:maj
+Interval: 3.7616326530612243s - 3.7848526077097504s
+
+Predicted Chord: G:min
+Interval: 3.7848526077097504s - 3.8545124716553287s
+
+Predicted Chord: Bb:maj
+Interval: 3.8545124716553287s - 3.877732426303855s
+
+Predicted Chord: G:min
+Interval: 3.877732426303855s - 3.900952380952381s
+
+Predicted Chord: Bb:maj
+Interval: 3.900952380952381s - 3.924172335600907s
+
+Predicted Chord: Eb:min
+Interval: 3.924172335600907s - 3.947392290249433s
+
+Predicted Chord: Eb:maj
+Interval: 3.947392290249433s - 4.1099319727891155s
+
+Predicted Chord: Eb:min
+Interval: 4.1099319727891155s - 4.156371882086168s
+
+Predicted Chord: G:min
+Interval: 4.156371882086168s - 4.179591836734694s
+
+Predicted Chord: Eb:maj
+Interval: 4.179591836734694s - 4.458231292517007s
+
+Predicted Chord: G:min
+Interval: 4.458231292517007s - 4.481451247165533s
+
+Predicted Chord: Eb:maj
+Interval: 4.481451247165533s - 4.504671201814059s
+
+Predicted Chord: G:min
+Interval: 4.504671201814059s - 4.760090702947846s
+
+Predicted Chord: Bb:maj
+Interval: 4.760090702947846s - 5.131609977324263s
+
+Predicted Chord: G:min
+Interval: 5.131609977324263s - 5.178049886621316s
+
+Predicted Chord: F#:maj
+Interval: 5.178049886621316s - 5.201269841269841s
+
+Predicted Chord: Bb:min
+Interval: 5.201269841269841s - 5.270929705215419s
+
+Predicted Chord: F#:maj
+Interval: 5.270929705215419s - 5.317369614512471s
+
+Predicted Chord: Eb:maj
+Interval: 5.317369614512471s - 6.013968253968254s
+
+Predicted Chord: Eb:min
+Interval: 6.013968253968254s - 6.03718820861678s
+
+Predicted Chord: G:min
+Interval: 6.03718820861678s - 6.060408163265306s
+
+Predicted Chord: Eb:maj
+Interval: 6.060408163265306s - 6.246167800453515s
+
+Predicted Chord: Eb:min
+Interval: 6.246167800453515s - 6.292607709750567s
+
+Predicted Chord: Eb:maj
+Interval: 6.292607709750567s - 6.339047619047619s
+
+Predicted Chord: G:min
+Interval: 6.339047619047619s - 6.362267573696145s
+
+Predicted Chord: Bb:maj
+Interval: 6.362267573696145s - 6.664126984126984s
+
+Predicted Chord: G:min
+Interval: 6.664126984126984s - 6.6873469387755105s
+
+Predicted Chord: Eb:maj
+Interval: 6.6873469387755105s - 6.757006802721088s
+
+Predicted Chord: Eb:min
+Interval: 6.757006802721088s - 6.780226757369615s
+
+Predicted Chord: D:maj
+Interval: 6.780226757369615s - 6.8034467120181406s
+
+Predicted Chord: Eb:maj
+Interval: 6.8034467120181406s - 6.919546485260771s
+
+Predicted Chord: G:min
+Interval: 6.919546485260771s - 6.989206349206349s
+
+Predicted Chord: F#:maj
+Interval: 6.989206349206349s - 7.012426303854875s
+
+Predicted Chord: F:maj
+Interval: 7.012426303854875s - 7.035646258503402s
+
+Predicted Chord: Eb:maj
+Interval: 7.035646258503402s - 7.22140589569161s
+
+Predicted Chord: C#:maj
+Interval: 7.22140589569161s - 7.244625850340136s
+
+Predicted Chord: Ab:min
+Interval: 7.244625850340136s - 7.291065759637188s
+
+Predicted Chord: Ab:maj
+Interval: 7.291065759637188s - 7.360725623582766s
+
+Predicted Chord: Ab:min
+Interval: 7.360725623582766s - 7.383945578231293s
+
+Predicted Chord: Ab:maj
+Interval: 7.383945578231293s - 7.4071655328798185s
+
+Predicted Chord: C#:maj
+Interval: 7.4071655328798185s - 7.430385487528345s
+
+Predicted Chord: Ab:min
+Interval: 7.430385487528345s - 7.453605442176871s
+
+Predicted Chord: C#:maj
+Interval: 7.453605442176871s - 7.476825396825397s
+
+Predicted Chord: F:min
+Interval: 7.476825396825397s - 7.987664399092971s
+
+Predicted Chord: Ab:maj
+Interval: 7.987664399092971s - 8.010884353741497s
+
+Predicted Chord: Ab:min
+Interval: 8.010884353741497s - 8.057324263038549s
+
+Predicted Chord: Ab:maj
+Interval: 8.057324263038549s - 8.103764172335602s
+
+Predicted Chord: C#:maj
+Interval: 8.103764172335602s - 8.126984126984127s
+
+Predicted Chord: Ab:min
+Interval: 8.126984126984127s - 8.150204081632653s
+
+Predicted Chord: E:maj
+Interval: 8.150204081632653s - 8.17342403628118s
+
+Predicted Chord: F:min
+Interval: 8.17342403628118s - 8.591383219954649s
+
+Predicted Chord: F:maj
+Interval: 8.591383219954649s - 8.614603174603175s
+
+Predicted Chord: F:min
+Interval: 8.614603174603175s - 8.684263038548753s
+
+Predicted Chord: F:maj
+Interval: 8.684263038548753s - 8.70748299319728s
+
+Predicted Chord: F:min
+Interval: 8.70748299319728s - 8.916462585034013s
+
+Predicted Chord: Ab:min
+Interval: 8.916462585034013s - 8.93968253968254s
+
+Predicted Chord: E:maj
+Interval: 8.93968253968254s - 8.962902494331066s
+
+Predicted Chord: Ab:min
+Interval: 8.962902494331066s - 9.05578231292517s
+
+Predicted Chord: E:maj
+Interval: 9.05578231292517s - 9.079002267573696s
+
+Predicted Chord: F:min
+Interval: 9.079002267573696s - 9.334421768707482s
+
+Predicted Chord: C:maj
+Interval: 9.334421768707482s - 9.357641723356009s
+
+Predicted Chord: G:min
+Interval: 9.357641723356009s - 9.380861678004536s
+
+Predicted Chord: G:maj
+Interval: 9.380861678004536s - 9.404081632653062s
+
+Predicted Chord: G:min
+Interval: 9.404081632653062s - 9.543401360544218s
+
+Predicted Chord: D:maj
+Interval: 9.543401360544218s - 9.566621315192744s
+
+Predicted Chord: G:min
+Interval: 9.566621315192744s - 9.58984126984127s
+
+Predicted Chord: Eb:maj
+Interval: 9.58984126984127s - 9.7059410430839s
+
+Predicted Chord: A:min
+Interval: 9.7059410430839s - 9.729160997732427s
+
+Predicted Chord: C:min
+Interval: 9.729160997732427s - 10.031020408163265s
+
+Predicted Chord: C:maj
+Interval: 10.031020408163265s - 10.054240362811791s
+
+Predicted Chord: Eb:maj
+Interval: 10.054240362811791s - 10.100680272108843s
+
+Predicted Chord: C:min
+Interval: 10.100680272108843s - 10.12390022675737s
+
+Predicted Chord: Ab:maj
+Interval: 10.12390022675737s - 10.193560090702947s
+
+Predicted Chord: C:min
+Interval: 10.193560090702947s - 10.24s
+
+Predicted Chord: Eb:maj
+Interval: 10.24s - 10.263219954648527s
+
+Predicted Chord: Ab:min
+Interval: 10.263219954648527s - 10.286439909297052s
+
+Predicted Chord: Ab:maj
+Interval: 10.286439909297052s - 10.309659863945578s
+
+Predicted Chord: Ab:min
+Interval: 10.309659863945578s - 10.402539682539683s
+
+Predicted Chord: Ab:maj
+Interval: 10.402539682539683s - 10.47219954648526s
+
+Predicted Chord: Ab:min
+Interval: 10.47219954648526s - 10.611519274376418s
+
+Predicted Chord: Ab:maj
+Interval: 10.611519274376418s - 10.65795918367347s
+
+Predicted Chord: Ab:min
+Interval: 10.65795918367347s - 10.681179138321996s
+
+Predicted Chord: Eb:maj
+Interval: 10.681179138321996s - 10.727619047619047s
+
+Predicted Chord: Ab:min
+Interval: 10.727619047619047s - 10.7740589569161s
+
+Predicted Chord: F#:min
+Interval: 10.7740589569161s - 10.866938775510205s
+
+Predicted Chord: A:maj
+Interval: 10.866938775510205s - 10.913378684807256s
+
+Predicted Chord: D:maj
+Interval: 10.913378684807256s - 10.936598639455783s
+
+Predicted Chord: F#:min
+Interval: 10.936598639455783s - 10.95981859410431s
+
+Predicted Chord: Eb:maj
+Interval: 10.95981859410431s - 11.099138321995465s
+
+Predicted Chord: Eb:min
+Interval: 11.099138321995465s - 11.122358276643991s
+
+Predicted Chord: Eb:maj
+Interval: 11.122358276643991s - 11.215238095238096s
+
+Predicted Chord: Ab:min
+Interval: 11.215238095238096s - 11.284897959183674s
+
+Predicted Chord: Eb:maj
+Interval: 11.284897959183674s - 11.377777777777778s
+
+Predicted Chord: Ab:min
+Interval: 11.377777777777778s - 11.400997732426303s
+
+Predicted Chord: Eb:maj
+Interval: 11.400997732426303s - 11.795736961451247s
+
+Predicted Chord: Ab:min
+Interval: 11.795736961451247s - 11.818956916099774s
+
+Predicted Chord: C#:min
+Interval: 11.818956916099774s - 11.842176870748299s
+
+Predicted Chord: D:maj
+Interval: 11.842176870748299s - 11.865396825396825s
+
+Predicted Chord: F#:min
+Interval: 11.865396825396825s - 11.888616780045352s
+
+Predicted Chord: Eb:min
+Interval: 11.888616780045352s - 11.911836734693878s
+
+Predicted Chord: Eb:maj
+Interval: 11.911836734693878s - 12.120816326530612s
+
+Predicted Chord: Eb:min
+Interval: 12.120816326530612s - 12.236916099773243s
+
+Predicted Chord: Ab:min
+Interval: 12.236916099773243s - 12.283356009070294s
+
+Predicted Chord: Eb:maj
+Interval: 12.283356009070294s - 12.329795918367347s
+
+Predicted Chord: Ab:min
+Interval: 12.329795918367347s - 12.353015873015874s
+
+Predicted Chord: Eb:maj
+Interval: 12.353015873015874s - 12.585215419501134s
+
+Predicted Chord: G:min
+Interval: 12.585215419501134s - 12.631655328798185s
+
+Predicted Chord: C#:min
+Interval: 12.631655328798185s - 12.678095238095239s
+
+Predicted Chord: Ab:maj
+Interval: 12.678095238095239s - 12.701315192743763s
+
+Predicted Chord: Ab:min
+Interval: 12.701315192743763s - 12.72453514739229s
+
+Predicted Chord: Eb:maj
+Interval: 12.72453514739229s - 12.770975056689343s
+
+Predicted Chord: G:min
+Interval: 12.770975056689343s - 12.817414965986394s
+
+Predicted Chord: Eb:maj
+Interval: 12.817414965986394s - 12.910294784580499s
+
+Predicted Chord: G:min
+Interval: 12.910294784580499s - 12.979954648526077s
+
+Predicted Chord: F:min
+Interval: 12.979954648526077s - 13.096054421768708s
+
+Predicted Chord: G:min
+Interval: 13.096054421768708s - 13.119274376417234s
+
+Predicted Chord: G:maj
+Interval: 13.119274376417234s - 13.142494331065759s
+
+Predicted Chord: C:min
+Interval: 13.142494331065759s - 13.165714285714285s
+
+Predicted Chord: G:min
+Interval: 13.165714285714285s - 13.305034013605443s
+
+Predicted Chord: Eb:maj
+Interval: 13.305034013605443s - 14.164172335600908s
+
+Predicted Chord: Ab:min
+Interval: 14.164172335600908s - 14.210612244897959s
+
+Predicted Chord: Eb:maj
+Interval: 14.210612244897959s - 14.396371882086168s
+
+Predicted Chord: Eb:min
+Interval: 14.396371882086168s - 14.44281179138322s
+
+Predicted Chord: Eb:maj
+Interval: 14.44281179138322s - 14.466031746031746s
+
+Predicted Chord: G:min
+Interval: 14.466031746031746s - 14.86077097505669s
+
+Predicted Chord: Bb:maj
+Interval: 14.86077097505669s - 14.907210884353741s
+
+Predicted Chord: Ab:min
+Interval: 14.907210884353741s - 14.930430839002268s
+
+Predicted Chord: Eb:maj
+Interval: 14.930430839002268s - 15.139410430839002s
+
+Predicted Chord: Eb:min
+Interval: 15.139410430839002s - 15.162630385487528s
+
+Predicted Chord: Eb:maj
+Interval: 15.162630385487528s - 15.301950113378684s
+
+Predicted Chord: G:min
+Interval: 15.301950113378684s - 15.32517006802721s
+
+Predicted Chord: E:maj
+Interval: 15.32517006802721s - 15.348390022675737s
+
+Predicted Chord: G:min
+Interval: 15.348390022675737s - 15.534149659863946s
+
+Predicted Chord: F#:maj
+Interval: 15.534149659863946s - 15.557369614512472s
+
+Predicted Chord: G:min
+Interval: 15.557369614512472s - 15.696689342403628s
+
+Predicted Chord: Bb:min
+Interval: 15.696689342403628s - 15.74312925170068s
+
+Predicted Chord: Bb:maj
+Interval: 15.74312925170068s - 15.766349206349206s
+
+Predicted Chord: Bb:min
+Interval: 15.766349206349206s - 15.81278911564626s
+
+Predicted Chord: G:min
+Interval: 15.81278911564626s - 15.952108843537415s
+
+Predicted Chord: Bb:maj
+Interval: 15.952108843537415s - 16.486167800453515s
+
+Predicted Chord: D:min
+Interval: 16.486167800453515s - 16.50938775510204s
+
+Predicted Chord: G:min
+Interval: 16.50938775510204s - 16.602267573696146s
+
+Predicted Chord: Bb:maj
+Interval: 16.602267573696146s - 16.741587301587302s
+
+Predicted Chord: E:maj
+Interval: 16.741587301587302s - 16.764807256235827s
+
+Predicted Chord: A:maj
+Interval: 16.764807256235827s - 16.81124716553288s
+
+Predicted Chord: E:maj
+Interval: 16.81124716553288s - 16.857687074829933s
+
+Predicted Chord: G:min
+Interval: 16.857687074829933s - 16.904126984126986s
+
+Predicted Chord: F#:maj
+Interval: 16.904126984126986s - 16.99700680272109s
+
+Predicted Chord: F#:min
+Interval: 16.99700680272109s - 17.020226757369613s
+
+Predicted Chord: F:min
+Interval: 17.020226757369613s - 17.04344671201814s
+
+Predicted Chord: C:maj
+Interval: 17.04344671201814s - 17.066666666666666s
+
+Predicted Chord: F:min
+Interval: 17.066666666666666s - 17.159546485260773s
+
+Predicted Chord: C:maj
+Interval: 17.159546485260773s - 17.182766439909297s
+
+Predicted Chord: F:min
+Interval: 17.182766439909297s - 17.205986394557822s
+
+Predicted Chord: C#:maj
+Interval: 17.205986394557822s - 17.22920634920635s
+
+Predicted Chord: F:min
+Interval: 17.22920634920635s - 17.252426303854875s
+
+Predicted Chord: C:maj
+Interval: 17.252426303854875s - 17.2756462585034s
+
+Predicted Chord: C:min
+Interval: 17.2756462585034s - 17.29886621315193s
+
+Predicted Chord: C#:min
+Interval: 17.29886621315193s - 17.39174603174603s
+
+Predicted Chord: Eb:maj
+Interval: 17.39174603174603s - 17.438185941043084s
+
+Predicted Chord: G:min
+Interval: 17.438185941043084s - 17.484625850340137s
+
+Predicted Chord: D:maj
+Interval: 17.484625850340137s - 17.554285714285715s
+
+Predicted Chord: C#:maj
+Interval: 17.554285714285715s - 17.57750566893424s
+
+Predicted Chord: Ab:min
+Interval: 17.57750566893424s - 17.623945578231293s
+
+Predicted Chord: E:maj
+Interval: 17.623945578231293s - 17.69360544217687s
+
+Predicted Chord: G:min
+Interval: 17.69360544217687s - 17.740045351473924s
+
+Predicted Chord: F:min
+Interval: 17.740045351473924s - 17.76326530612245s
+
+Predicted Chord: Ab:min
+Interval: 17.76326530612245s - 17.832925170068027s
+
+Predicted Chord: Ab:maj
+Interval: 17.832925170068027s - 17.902585034013605s
+
+Predicted Chord: Ab:min
+Interval: 17.902585034013605s - 17.925804988662133s
+
+Predicted Chord: F:min
+Interval: 17.925804988662133s - 17.949024943310658s
+
+Predicted Chord: Ab:maj
+Interval: 17.949024943310658s - 18.134784580498867s
+
+Predicted Chord: Eb:maj
+Interval: 18.134784580498867s - 18.15800453514739s
+
+Predicted Chord: G:min
+Interval: 18.15800453514739s - 18.204444444444444s
+
+Predicted Chord: C#:maj
+Interval: 18.204444444444444s - 18.22766439909297s
+
+Predicted Chord: E:maj
+Interval: 18.22766439909297s - 18.250884353741498s
+
+Predicted Chord: C#:maj
+Interval: 18.250884353741498s - 18.320544217687075s
+
+Predicted Chord: F#:min
+Interval: 18.320544217687075s - 18.3437641723356s
+
+Predicted Chord: D:maj
+Interval: 18.3437641723356s - 18.413424036281178s
+
+Predicted Chord: C#:maj
+Interval: 18.413424036281178s - 18.436643990929706s
+
+Predicted Chord: E:maj
+Interval: 18.436643990929706s - 18.45986394557823s
+
+Predicted Chord: Ab:min
+Interval: 18.45986394557823s - 18.52952380952381s
+
+Predicted Chord: Eb:maj
+Interval: 18.52952380952381s - 18.599183673469387s
+
+Predicted Chord: G:min
+Interval: 18.599183673469387s - 18.622403628117915s
+
+Predicted Chord: Eb:min
+Interval: 18.622403628117915s - 18.64562358276644s
+
+Predicted Chord: Eb:maj
+Interval: 18.64562358276644s - 18.784943310657596s
+
+Predicted Chord: G:min
+Interval: 18.784943310657596s - 19.017142857142858s
+
+Predicted Chord: C#:min
+Interval: 19.017142857142858s - 19.040362811791383s
+
+Predicted Chord: F:min
+Interval: 19.040362811791383s - 19.06358276643991s
+
+Predicted Chord: G:min
+Interval: 19.06358276643991s - 19.086802721088436s
+
+Predicted Chord: C#:min
+Interval: 19.086802721088436s - 19.11002267573696s
+
+Predicted Chord: C#:maj
+Interval: 19.11002267573696s - 19.13324263038549s
+
+Predicted Chord: Ab:maj
+Interval: 19.13324263038549s - 19.249342403628116s
+
+Predicted Chord: Ab:min
+Interval: 19.249342403628116s - 19.272562358276645s
+
+Predicted Chord: Eb:min
+Interval: 19.272562358276645s - 19.29578231292517s
+
+Predicted Chord: Eb:maj
+Interval: 19.29578231292517s - 19.319002267573698s
+
+Predicted Chord: G:min
+Interval: 19.319002267573698s - 19.365442176870747s
+
+Predicted Chord: Bb:maj
+Interval: 19.365442176870747s - 19.481541950113378s
+
+Predicted Chord: G:min
+Interval: 19.481541950113378s - 19.504761904761907s
+
+Predicted Chord: D:maj
+Interval: 19.504761904761907s - 19.52798185941043s
+
+Predicted Chord: Bb:maj
+Interval: 19.52798185941043s - 19.551201814058956s
+
+Predicted Chord: F#:maj
+Interval: 19.551201814058956s - 19.574421768707484s
+
+Predicted Chord: C#:min
+Interval: 19.574421768707484s - 19.59764172335601s
+
+Predicted Chord: F:min
+Interval: 19.59764172335601s - 19.620861678004534s
+
+Predicted Chord: Ab:maj
+Interval: 19.620861678004534s - 19.644081632653062s
+
+Predicted Chord: C#:min
+Interval: 19.644081632653062s - 19.71374149659864s
+
+Predicted Chord: G:min
+Interval: 19.71374149659864s - 19.760181405895693s
+
+Predicted Chord: Eb:maj
+Interval: 19.760181405895693s - 19.783401360544218s
+
+Predicted Chord: C#:maj
+Interval: 19.783401360544218s - 19.82984126984127s
+
+Predicted Chord: D:min
+Interval: 19.82984126984127s - 19.969160997732427s
+
+Predicted Chord: E:maj
+Interval: 19.969160997732427s - 19.99238095238095s
+
+Predicted Chord: C#:min
+Interval: 19.99238095238095s - 20.01560090702948s
+
+Predicted Chord: C#:maj
+Interval: 20.01560090702948s - 20.085260770975058s
+
+Predicted Chord: G:min
+Interval: 20.085260770975058s - 20.108480725623583s
+
+Predicted Chord: Bb:min
+Interval: 20.108480725623583s - 20.131700680272107s
+
+Predicted Chord: F:maj
+Interval: 20.131700680272107s - 20.154920634920636s
+
+Predicted Chord: Bb:min
+Interval: 20.154920634920636s - 20.201360544217685s
+
+Predicted Chord: F#:maj
+Interval: 20.201360544217685s - 20.224580498866214s
+
+Predicted Chord: Eb:maj
+Interval: 20.224580498866214s - 20.24780045351474s
+
+Predicted Chord: D:min
+Interval: 20.24780045351474s - 20.271020408163267s
+
+Predicted Chord: C#:maj
+Interval: 20.271020408163267s - 20.29424036281179s
+
+Predicted Chord: D:min
+Interval: 20.29424036281179s - 20.410340136054423s
+
+Predicted Chord: A:maj
+Interval: 20.410340136054423s - 20.433560090702947s
+
+Predicted Chord: Eb:maj
+Interval: 20.433560090702947s - 20.503219954648525s
+
+Predicted Chord: A:maj
+Interval: 20.503219954648525s - 20.54965986394558s
+
+Predicted Chord: Bb:min
+Interval: 20.54965986394558s - 20.572879818594103s
+
+Predicted Chord: G:min
+Interval: 20.572879818594103s - 20.619319727891156s
+
+Predicted Chord: Bb:min
+Interval: 20.619319727891156s - 20.64253968253968s
+
+Predicted Chord: F#:maj
+Interval: 20.64253968253968s - 20.66575963718821s
+
+Predicted Chord: Bb:maj
+Interval: 20.66575963718821s - 20.688979591836734s
+
+Predicted Chord: D:maj
+Interval: 20.688979591836734s - 20.712199546485262s
+
+Predicted Chord: Eb:maj
+Interval: 20.712199546485262s - 20.805079365079365s
+
+Predicted Chord: G:min
+Interval: 20.805079365079365s - 20.96761904761905s
+
+Predicted Chord: F#:min
+Interval: 20.96761904761905s - 20.990839002267574s
+
+Predicted Chord: Ab:min
+Interval: 20.990839002267574s - 21.0140589569161s
+
+Predicted Chord: F#:min
+Interval: 21.0140589569161s - 21.060498866213152s
+
+Predicted Chord: Eb:maj
+Interval: 21.060498866213152s - 21.083718820861677s
+
+Predicted Chord: G:min
+Interval: 21.083718820861677s - 21.13015873015873s
+
+Predicted Chord: F:min
+Interval: 21.13015873015873s - 21.153378684807254s
+
+Predicted Chord: G:min
+Interval: 21.153378684807254s - 22.31437641723356s
+
